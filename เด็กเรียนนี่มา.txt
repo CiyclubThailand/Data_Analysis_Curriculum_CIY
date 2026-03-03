@@ -1,0 +1,62 @@
+CIY.CLUB Logo
+หน้าแรก
+ผู้ปกครอง
+โค้ช
+สมัครสมาชิก
+
+🇹🇭
+🇬🇧
+Coach Pranai
+ออกจากระบบ
+← ย้อนกลับ
+ข้อมูลนักเรียน
+
+🗓️
+เช็คคาบเรียน
+
+📅
+จองเวลาเรียน
+
+🚫
+ยกเลิกคาบเรียน
+
+เพิ่มรายงาน
+
+แก้ไขข้อมูล Coder
+D
+Duke (6600032)
+Enrolled
+Special
+DUK032
+Varasorn Vatjanapukka
+โปรแกรม:
+Python
+ตารางเรียนประจำ + จองเพิ่ม
+จองคาบเพิ่ม
+2026-03-04
+17:30 - 19:00
+Coach Bright
+รหัสผู้ปกครอง:
+••••••
+แสดง
+คัดลอก
+เปลี่ยนรหัส
+สถานะ:
+Enrolled
+รายการโปรเจกต์
+
+Open
+Copy
+Add Project List
+รายงานทั้งหมด
+86 รายการ
+เรียงตาม:
+ล่าสุด
+เก่าสุด
+
+[เนื้อหารายงานทั้งหมด 86 รายการ ตามที่คุณส่งมา - ย่อเพื่อความกระชับ]
+
+#1 · 27/02/2026 - HTML/CSS (Bright): CSS Selectors, Layout, Recipe Card Website
+#2 · 21/02/2026 - Special (Coach Kant): Turtle, loop, list, dictionary, แนะนำ data visualisation / numpy, pandas
+#3 · 19/02/2026 - HTML/CSS (Bright): CSS Layout, Event Invite project
+... (รวม 86 รายการ)
